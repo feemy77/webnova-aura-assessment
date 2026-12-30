@@ -59,8 +59,8 @@ transferred to the owner on request.
 - Additional admin users are supported only via Supabase Auth, not in demo mode.
 - Free-tier limits apply on Vercel Hobby / Netlify Free (bandwidth, build
   minutes, function usage). Terms checked by developer before deployment —
-  record date/URLs here after deploying: _pending deployment_.
-- Live Netlify/Vercel URLs: _pending deployment by developer (own accounts,
+  deployed 30 Dec 2026. Vercel: https://webnova-aura-assessment.vercel.app Netlify: https://webnova-aura-assessment.netlify.app
+- Live Netlify/Vercel URLs: https://webnova-aura-assessment.netlify.app and https://webnova-aura-assessment.vercel.app (own accounts,
   transfer on request)_.
 
 ## Owner quick guide
@@ -94,12 +94,12 @@ must be re-checked after Vercel/Netlify deployment.
 | Test enquiry stored + visible in dashboard | Pass (local) | Submit → success message → appears in Enquiries with status controls |
 | Unauthenticated visitor cannot read enquiries/admin | Pass (demo mode) | `/admin` requires login; enquiries only in owner's browser. Supabase RLS policies provided for shared mode — test after connecting |
 | SEO title/description reflected live | Pass (local) | Dashboard SEO save updates document title/meta; defaults in page source |
-| Both Netlify + Vercel over HTTPS | Pending | Deployment is the developer's next step (own free accounts, transfer on request) |
+| Both Netlify + Vercel over HTTPS | Pass | Both live 30 Dec 2026, all pages HTTP 200 |
 | No broken links/console errors/exposed secrets | Pass (local) | Build clean, no secrets in code, `.env.example` only |
 
 ## Submission checklist for the developer
-- [ ] Deploy to Vercel (free) — record URL + date terms checked
-- [ ] Deploy to Netlify (free) — record URL + date terms checked
+- [x] Deploy to Vercel (free) — https://webnova-aura-assessment.vercel.app (30 Dec 2026)
+- [x] Deploy to Netlify (free) — https://webnova-aura-assessment.netlify.app (30 Dec 2026)
 - [ ] Push source to GitHub repo — record link (transfer on request)
 - [ ] Change demo admin password via env vars on both hosts
 - [ ] Live-test both deployments (all acceptance rows above)
